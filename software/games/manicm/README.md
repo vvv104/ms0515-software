@@ -26,6 +26,9 @@ H-L toggle the music, A-G pause, SHIFT with SPACE goes back to the title,
 and SHIFT with SPACE at the title leaves for RT-11.  A jump key held
 jumps once, where the Spectrum jumps again on landing: the MS 7004
 repeats a held key by a code that does not say which key it is, so a
-repeat never starts a jump - and SPACE tapped while walking jumps once.  The game runs on
+repeat never starts a jump.  While a key repeats the keyboard hears no
+other, so a running jump is pressed within 0.4 s of the walk key; a jump
+after that comes once the walk key is let go, and goes straight up.  The
+game turns the keyboard's click off.  The game runs on
 every system of the collection, Rodionov's included: it ends at 70000,
 under his monitor.
